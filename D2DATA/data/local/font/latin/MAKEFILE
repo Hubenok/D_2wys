@@ -1,0 +1,46 @@
+all :makefile
+  d2crop -e32 -C font16.rsp -P \d2\data\global\palette\static\pal.dat -o font16.dc6 -u -a256 -t 
+  d2crop -e32 -C font24.rsp -P \d2\data\global\palette\static\pal.dat -o font24.dc6 -u -a256 -t 
+  d2crop -e32 -C font30.rsp -P \d2\data\global\palette\static\pal.dat -o font30.dc6 -u -a256 -t 
+  d2crop -e32 -C font42.rsp -P \d2\data\global\palette\static\pal.dat -o font42.dc6 -u -a256 -t 
+  d2font font16.txt font16.tbl
+ d2font font24.txt font24.tbl
+ d2font font30.txt font30.tbl
+ d2font font42.txt font42.tbl
+
+fontexocet10.dc6: fontexocet10.tga makefile
+  d2crop -e32 -C fontexocet10.rsp -P \d2\data\global\palette\static\pal.dat -o fontexocet10.dc6 -u -a256 -t 
+  d2font fontexocet10.txt fontexocet10.tbl
+
+fontridiculous.dc6: fontridiculous.tga makefile
+  d2crop -e32 -C fontridiculous.rsp -P \d2\data\global\palette\static\pal.dat -o fontridiculous.dc6 -u -a256 -t 
+  d2font fontridiculous.txt fontridiculous.tbl
+
+ReallyTheLastSucker.dc6: ReallyTheLastSucker.tga makefile
+  d2crop -e32 -C ReallyTheLastSucker.rsp -P \d2\data\global\palette\static\pal.dat -o ReallyTheLastSucker.dc6 -u -a256 -t 
+  d2font ReallyTheLastSucker.txt ReallyTheLastSucker.tbl
+
+font8.dc6: font8.dh6
+  d2pal font8.dh6 @font.rsp
+
+font6.dc6: font6.tga makefile
+  d2crop -e32 -C font6.rsp -P \d2\data\global\palette\static\pal.dat -o font6.dc6 -u -a256 -t 
+  d2font font6.txt font6.tbl
+
+
+font16.dc6: font16.dh6
+  d2pal font16.dh6 @font.rsp
+
+font24.dc6: font24.dh6
+  d2pal font24.dh6 @font.rsp
+
+font30.dc6: font30.dh6
+  d2pal font30.dh6 @font.rsp
+
+font42.dc6: font42.dh6
+  d2pal font42.dh6 @font.rsp
+
+
+test:
+  d2crop -e32 -C font16.rsp -P \d2\data\global\palette\static\pal.dat -o font16.dc6 -u -a256 -t 
+

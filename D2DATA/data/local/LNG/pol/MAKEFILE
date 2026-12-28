@@ -1,0 +1,98 @@
+# set D2FONTDIR=c:\d2\data\local\font
+# set D2DOCSDIR=c:\d2\data\local\docs\eng
+# set D2BINDIR=c:\d2\bin
+# set BETA=1
+# set EXPANSION=0
+# set GUILD=0
+# set D2TEXTCALC=0
+# set D2SOUNDDIR=c:\d2\data\local\sfx
+# set D2FONTTYPE=latin2
+# set SCROLLINGPIXELWIDTH=295
+#############################################################################
+# NMAKE makefile for string data
+#############################################################################
+
+all: string.tbl act1.txt act2.txt act3.txt english.txt expansion.txt otheract.txt guild.txt
+
+clean:
+	del act1.txt
+	del act2.txt
+	del act3.txt
+	del act4.txt
+	del expansion.txt
+	del otheract.txt
+	del guild.txt
+
+string.tbl: polish.txt makefile act1.txt act2.txt act3.txt act4.txt otheract.txt expansion.txt guild.txt bnetd2help.txt
+	$(D2BINDIR)\d2txttbl2 polish.txt string.tbl $(D2FONTDIR)\latin2\default.map
+	copy polish.txt beta
+	copy guild.txt beta
+	copy expansion.txt beta
+	copy bnetd2helpinput.txt beta\bnetd2help.txt
+	cd beta
+	$(D2BINDIR)\d2txttbl2 polish.txt string.tbl $(D2FONTDIR)\latin2\default.map
+	cd \d2\data\local\lng\eng
+
+
+
+act1.txt: $(D2DOCSDIR)\a1npc.txt makefile
+!IF "$(D2TEXTCALC)" == "1"
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a1npc.txt -oact1.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0 -r -s$(D2SOUNDDIR)
+!ELSE
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a1npc.txt -oact1.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0
+!ENDIF
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a1npc.txt -obeta\act1.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0
+
+act2.txt: $(D2DOCSDIR)\a2npc.txt makefile
+!IF "$(D2TEXTCALC)" == "1"
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a2npc.txt -oact2.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0 -r -s$(D2SOUNDDIR)
+!ELSE
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a2npc.txt -oact2.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0
+!ENDIF
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a2npc.txt -obeta\act2.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0 -z1
+
+
+act3.txt: $(D2DOCSDIR)\a3npc.txt makefile
+!IF "$(D2TEXTCALC)" == "1"
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a3npc.txt -oact3.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0 -r -s$(D2SOUNDDIR)
+!ELSE
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a3npc.txt -oact3.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0
+!ENDIF
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a3npc.txt -obeta\act3.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0 -z1
+
+act4.txt: $(D2DOCSDIR)\a4npc.txt makefile
+!IF "$(D2TEXTCALC)" == "1"
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a4npc.txt -oact4.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0 -r -s$(D2SOUNDDIR)
+!ELSE
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a4npc.txt -oact4.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0
+!ENDIF
+	$(D2BINDIR)\textprep2 -f$(D2DOCSDIR)\a4npc.txt -obeta\act4.txt -d$(D2FONTDIR)\$(D2FONTTYPE)\fontformal11.tbl -m$(D2FONTDIR)\latin2\default.map -w$(SCROLLINGPIXELWIDTH) -L0 -z1
+
+
+otheract.txt: otheractinput.txt makefile
+	copy otheractinput.txt otheract.txt
+	copy otheractinput.txt beta
+	cd beta
+	$(D2BINDIR)\betawipe otheractinput.txt otheract.txt
+	cd ..
+
+guild.txt: guildinput.txt makefile
+!IF "$(GUILD)" == "1" 
+	copy guildinput.txt guild.txt
+!ELSE
+	$(D2BINDIR)\betawipe guildinput.txt guild.txt
+!ENDIF
+	copy guildinput.txt beta
+
+bnetd2help.txt: bnetd2helpinput.txt makefile
+	copy bnetd2helpinput.txt bnetd2help.txt
+	copy bnetd2helpinput.txt beta\bnetd2help.txt
+	
+
+expansion.txt: expansioninput.txt makefile
+!IF "$(EXPANSION)" == "1"
+	copy expansioninput.txt expansion.txt
+!ELSE
+	$(D2BINDIR)\betawipe expansioninput.txt expansion.txt
+!ENDIF
+	copy expansion.txt beta

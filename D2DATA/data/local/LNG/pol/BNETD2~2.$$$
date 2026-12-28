@@ -1,0 +1,153 @@
+D2bnetHelp50, strD2bnetHelp50, "INFORMACJE O ROZMOWACH (CHAT HELP)"
+D2bnetHelp, strD2bnetHelp, "KOMENDY DO ROZMÓW (CHAT COMMANDS)"
+D2bnetHelp2a, strD2bnetHelp2a, "Aby wybraæ postaæ l-kliknij na jej portrecie, tak aby zosta³ podœwietlony. Aby cofn¹æ zaznaczenie kliknij na nim ponownie."
+
+D2bnetHelpa, strD2bnetHelpa, "Przyciski umieszczone w lewej czêœci ekranu, pod Oknem rozmów (Chat Window), maj¹ nastêpuj¹ce funkcje:"
+
+D2bnetHelp1, strD2bnetHelp1, "WYŒLIJ (SEND) wyœwietla komunikat wszystkim, którzy znajduj¹ siê na Twoim kanale rozmów, bez wzglêdu na to jaki portret jest aktualnie wybrany. Ta opcja zostaje uruchomiona gdy tylko zaczniesz coœ wpisywaæ w Polu Tekstowym."
+
+D2bnetHelp2, strD2bnetHelp2, "SZEPNIJ (WHISPER) pozwala na wys³anie wiadomoœci tylko do wybranej postaci. Ta opcja zostaje uruchomiona gdy tylko wybierzesz inn¹ postaæ i zaczniesz wpisywaæ coœ w polu tekstowym."
+
+D2bnetHelp3, strD2bnetHelp3, "ODRZUÆ (SQUELCH) pozwala na oddzielenie wiadomoœci przychodz¹cych, wysy³anych przez wybrane postacie. Postacie które zostan¹ wybrane do tej opcji bêd¹ zaznaczone czerwonym X-em. Opcja ta zostanie uruchomiona gdy tylko wybierzesz inn¹ postaæ."
+
+D2bnetHelp4, strD2bnetHelp4, "PRZYWRÓÆ (UNSQUELH) umo¿liwia ponowne odbieranie wiadomoœci wysy³anych przez postaæ która zosta³a zaznaczona do opcji ODRZUÆ (SQUELCH)."
+
+D2bnetHelp5, strD2bnetHelp5, "UJAWNIJ (EMOTE) pozwala Ci na wykonanie dzia³ania, które bêdzie widziane jako tekst przez wszystkie osoby znajduj¹ce siê w pokoju rozmów."
+
+D2bnetHelp5a, strD2bnetHelp5a, "Jeœli Doomhammer chce pozdrowiæ graczy na kanale rozmów, mo¿e wpisaæ <pozdrawia wszystkich.> i klikn¹æ na przycisk EMOTE. Wszyscy obecni na tym kanale otrzymaj¹ komunikat <Dooomhammer pozdrawia wszystkich.>. Ta opcja zostanie uruchomiona gdy tylko zaczniesz coœ wpisywaæ w polu tekstowym."
+
+D2bnetHelp6, strD2bnetHelp6, "yc5Zielony tekstyc4 wskazuje kiedy ktoœ do³¹cza (JOIN) do kana³u rozmów lub go opuszcza (LEAVE)."
+D2bnetHelp7, strD2bnetHelp7, "yc0Bia³y tekstyc4 wskazuje co Moderator kana³u powiedzia³ do wszystkich osób na kanale rozmów."
+D2bnetHelp8, strD2bnetHelp8, "yc7Z³oty tekstyc4 wskazuje co Ty lub inni powiedzieli do wszystkich obecnym na kanale rozmów."
+D2bnetHelp9, strD2bnetHelp9, "yc2Zielony tekstyc4 wskazuje co szepn¹³eœ (WHISPER) do konkretnej osoby lub jak¹kolwiek wiadomoœæ, która zosta³a Ci w ten sposób przekazana na kanale rozmów."
+D2bnetHelp10, strD2bnetHelp10, "yc3Niebieski tekstyc4 zaznacza dzia³ania podjête na kanale rozmów przez ludzi lub komunikaty przes³ane bezpoœrednio z battle.net."
+
+D2bnetHelp11, strD2bnetHelp11, "yc1Czerwony tekstyc4 reprezentuje komunikaty o b³êdach wys³ane bezpoœrednio z battle.net."
+
+D2bnetHelp36, strD2bnetHelp36, "OKNO DIALOGOWE (DIALOGUE WINDOW)"
+D2bnetHelp36a, strD2bnetHelp36a, "To, znajduj¹ce siê po prawej stronie ekranu okno s³u¿y do wyœwietlania informacji dotycz¹cych zarówno gry jak i profilu. W przeciwieñstwie do okna rozmów ten obszar zmienia siê w zale¿noœci od uruchomionej funkcji. Przyciski tych funkcji zosta³y szczegó³owo omówione w poni¿szej sekcji:"
+ 
+D2bnetHelp37, strD2bnetHelp37, "STWÓRZ (CREATE)"
+D2bnetHelp37a, strD2bnetHelp37a, "Umo¿liwia stworzenie rozgrywki do której mog¹ do³¹czyæ inni gracze. Poni¿ej znajduje siê lista czynników, które musz¹ zostaæ okreœlone podczas tworzenia nowej rozgrywki, niektóre z nich s¹ jednak opcjonalne."
+
+D2bnetHelp38, strD2bnetHelp38, "Nazwa rozgrywki (Game Name), która zostanie wyœwietlona w ekranie Do³¹czenia do rozgrywki (Join Screen). Mo¿e ona byæ zagadkowa lub opisowa, chocia¿ pewne s³owa i nazwy s¹ zastrze¿one."
+
+D2bnetHelp39, strD2bnetHelp39, "Has³o (PASSOWRD) pozwala na stworzenie rozgrywki prywatnej. Inni gracze, którzy zechc¹ do niej do³¹czyæ bêd¹ musieli znaæ wybrane przez Ciebie has³o."
+
+D2bnetHelp40, strD2bnetHelp40, "Dziêki Opisowi Rozgrywki mo¿esz powiedzieæ kilka s³ów o przygotowywanej rozgrywce. To dobry sposób na zareklamowanie jej pewnym typom graczy albo postaci, jakie chêtnie byœ w niej widzia³."
+
+D2bnetHelp41, strD2bnetHelp41, "Maksymalna liczba graczy (MAXIMUM NUMBER OF PLAYERS) okreœla limit osób, które mog¹ jednoczeœnie korzystaæ z Twojej rozgrywki. Domyœlne ustawienie to 8. Mo¿esz je zmieniæ klikaj¹c na strza³kach znajduj¹cych siê obok tego pola."
+
+D2bnetHelp42, strD2bnetHelp42, "Zró¿nicowanie postaci (CHARACTER DIFFERENCE) okreœla granice poziomu Twojej postaci i postaci innych graczy, którzy chc¹ siê w³¹czyæ w rozgrywkê. Domyœlne ustawienie tej opcji to brak restrykcji poziomu."
+D2bnetHelp42a, strD2bnetHelp42a, "Aby okreœliæ ograniczenie, kliknij na polu kontrolnym znajduj¹cym siê obok tej opcji. Liczba 5 oznacza, ¿e poziom do³¹czaj¹cych do gry postaci nie mo¿e siê ró¿niæ wiêcej ni¿ o 5 od poziomu Twojej postaci. Mo¿esz zmieniæ ró¿nicê poziomów klikaj¹c na strza³ki znajduj¹ce siê obok tego pola."
+
+D2bnetHelp43, strD2bnetHelp43, "Normalny, Koszmar i Piek³o okreœlaj¹ poziom trudnoœci rozgrywki. Domyœlne ustawienie to Normalny. Aby rozpocz¹æ rozgrywkê na poziomie Koszmar lub Piek³o postacie musz¹ spe³niaæ pewne warunki. Do tego czasu poziomy te nie bêd¹ dostêpne."
+
+D2bnetHelp44, strD2bnetHelp44, "DO£¥CZ (JOIN)"
+D2bnetHelp44ab, strD2bnetHelp44b, "Pozwala na do³¹czenie do istniej¹cej rozgrywki. Rozgrywki wymienione w tym ekranie s¹ uwa¿ane za Publiczne i mo¿na siê do nich w³¹czyæ zawsze kiedy pojawia siê wolne miejsce dla gracza."
+D2bnetHelp44a, strD2bnetHelp44a, "Po wybraniu rozgrywki z tej listy wyœwietlone zostan¹ informacje na temat gry, w³¹czaj¹c w to dane postaci oraz akt, w którym siê rozpoczê³a. Aby do³¹czyæ do Rozgrywki prywatnej trzeba wpisaæ jej nazwê i has³o."
+
+D2bnetHelp45, strD2bnetHelp45, "KANA£ (CHANNEL)"
+D2bnetHelp45b, strD2bnetHelp45b, "Umo¿liwia w³¹czenie siê w kana³ rozmów lub stworzenie w³asnego. Aby wejœæ na istniej¹cy publiczny kana³ rozmów wybierz pozycjê z listy kana³ów i kliknij na przycisk OK. Aby wejœæ na kana³ prywatny bêdziesz musia³ wpisaæ jego nazwê." 
+D2bnetHelp45a, strD2bnetHelp45a, "Je¿eli chcesz za³o¿yæ w³asny kana³ wpisz jego nazwê w Pole Nazwy Kana³u. Jeœli nie ma kana³u o takiej nazwie to zostanie on automatycznie utworzony."
+
+D2bnetHel46, strD2bnetHelp46, "RANKING (LADDER)"
+D2bnetHelp46a, strD2bnetHelp46a, "Pozwala sprawdziæ pozycjê Twojej postaci w rankingu Diablo II Twojej Krainy."
+
+D2bnetHelp47, strD2bnetHelp47, "ZWYK£Y RANKING (STANDARD LADDER) powoduje wyœwietlenie listy 100 najlepszych postaci, uszeregowanych wzglêdem doœwiadczenia. Zgodnie z domyœlnym ustawieniem wyœwietlony zostanie ogólny ranking, ale mo¿esz przejrzeæ uporz¹dkowane listy wybieraj¹c opcjê Wed³ug Klas." 
+
+D2bnetHelp48, strD2bnetHelp48, "RANKING ZAWODOWCÓW (HARDCORE LADDER) wyœwietla listê 100 najlepszych Zawodowców, uporz¹dkowanych wzglêdem doœwiadczenia. Zgodnie z domyœlnym ustawieniem wyœwietlony zostanie ogólny ranking, ale mo¿esz przejrzeæ uporz¹dkowane listy wybieraj¹c opcjê Wed³ug Klas."
+
+D2bnetHelp49, strD2bnetHelp49, "WYJŒCIE (QUIT) spowoduje zamkniêcie interfejsu rozmów Battle.net i przeniesie Ciê z powrotem na ekran wyboru postaci. Chocia¿ ci¹gle bêdziesz po³¹czony z Battle.net nie bêdziesz móg³ rozmawiaæ ani rozpocz¹æ gry do czasu wybrania postaci."
+
+D2bnetHelp12, strD2bnetHelp12, "KOMENDY ZAAWANSOWANE (ADVANCED COMMANDS)"
+D2bnetHelp12c, strD2bnetHelp12c, "Korzystaj¹c z zaawansowanych poleceñ musisz u¿ywaæ nazw kont na battle.net; stosowanie nazw postaci z Diablo II nie przyniesie skutku."
+
+D2bnetHelp12b, strD2bnetHelp12b, "Aby znaleŸæ nazwê konta powi¹zanego z postaci¹, przytrzymaj kursor nad t¹ postaci¹ albo wejdŸ do Profilu postaci p-klikaj¹c na portrecie postaci."
+
+D2bnetHelp12a, strD2bnetHelp12a, "Mo¿esz skorzystaæ z ka¿dej z tych zaawansowanych opcji wpisuj¹c poni¿sze komendy w Polu tekstowym, tam gdzie normalnie wpisuje siê komunikaty:"
+
+D2bnetHelp13, strD2bnetHelp13, "whisper <nazwakonta>, /w <nazwakonta>"
+D2bnetHelp13b, strD2bnetHelp13b, "/msg <nazwakonta>, /m <nazwakonta>" 
+D2bnetHelp13a, strD2bnetHelp13a, "Powoduje wys³anie prywatnej wiadomoœci do innego u¿ytkownika battle.net"
+
+D2bnetHelp14, strD2bnetHelp14, "/me, /emote"
+D2bnetHelp14a, strD2bnetHelp14a, "Pozwala na wykonanie jakiejœ akcji w pokoju rozmów."
+
+D2bnetHelp15, strD2bnetHelp15, "/squelch <nazwakonta>"
+D2bnetHelp15b, strD2bnetHelp15b, "/ignore <account name>"
+D2bnetHelp15a, strD2bnetHelp15a, "Umo¿liwia ignorowanie wiadomoœci wysy³anych przez zaznaczonego u¿ytkownika."
+
+D2bnetHelp16, strD2bnetHelp16, "/unsquelch <nazwakonta>"
+D2bnetHelp16b, strD2bnetHelp16b, "/unignore <nazwakonta>"
+D2bnetHelp16a, strD2bnetHelp16a, "Pozwala z powrotem przyjmowaæ komunikaty od tego u¿ytkownika."
+
+D2bnetHelp17, strD2bnetHelp17, "/away <powód>"
+D2bnetHelp17a, strD2bnetHelp17a, "Dziêki tej komendzie mo¿esz powiadomiæ innych ludzi, którzy wysy³aj¹ do Ciebie wiadomoœci, ¿e nie ma Ciê przy klawiaturze i nie mo¿esz odpowiedzieæ. Musisz podaæ powód nieobecnoœci wpisuj¹c go za poleceniem /away. Aby wy³¹czyæ ten automatyczny komunikat, kiedy wrócisz do komputera wpisz po prostu /away."  
+
+D2bnetHelp18, strD2bnetHelp18, "/dnd" 
+D2bnetHelp18a, strD2bnetHelp18a, "Dziêki tej opcji mo¿esz powiadomiæ ludzi, którzy przesy³aj¹ Ci wiadomoœci, ¿e nie chcesz by Ci przeszkadzano. Musisz podaæ powód nieobecnoœci wpisuj¹c go za poleceniem /away. Aby wy³¹czyæ ten automatyczny komunikat po powrocie do klawiatury wpisz /dnd." 
+
+D2bnetHelp19, strD2bnetHelp19, "/channel <nazwakana³u>, /join <nazwakana³u>"
+D2bnetHelp19a, strD2bnetHelp19a, "Przenosi Ciê na wybrany kana³ battle.net. Jeœli chcesz wejœæ na kana³ pomocy technicznej wpisz po prostu /channel technical support. Jeœli bêdziesz chcia³ wejœæ na kana³, który nie istnieje, to zostanie on automatycznie utworzony."
+
+D2bnetHelp20, strD2bnetHelp20, "/who <nazwakana³u>"
+D2bnetHelp20a, strD2bnetHelp20a, "Wyœwietla listê kont graczy na battle.net, którzy aktualnie znajduj¹ siê na wybranym kanale battle.net." 
+
+D2bnetHelp21, strD2bnetHelp21, "/ban <nazwakonta>" 
+D2bnetHelp21a, strD2bnetHelp21a, "Banuje gracza z prywatnego kana³u. Ta komenda mo¿e zostaæ wpisana tylko przez operatora kana³u."
+
+D2bnetHelp22, strD2bnetHelp22, "/unban <nazwakonta>"
+D2bnetHelp22a, strD2bnetHelp22a, "Umo¿liwia zbanowanemu graczowi powrót na prywatny kana³."
+
+D2bnetHelp23, strD2bnetHelp23, "/designate <nazwakonta>"
+D2bnetHelp23a, strD2bnetHelp23a, "Pozwala na wybranie gracza, który bêdzie kolejnym operatorem kana³u, kiedy aktualny operator opuœci kana³. Ta komenda mo¿e zostaæ wpisana jedynie przez aktualnego operatora Kana³u."
+
+D2bnetHelp24, strD2bnetHelp24, "/kick <nazwakonta>"
+D2bnetHelp24a, strD2bnetHelp24a, "Wyrzuca gracza z prywatnego kana³u. Ta komenda mo¿e zostaæ wpisana tylko przez operatora kana³u. Wyrzucony gracz mo¿e jednak natychmiast wróciæ na kana³."
+
+D2bnetHelp25, strD2bnetHelp25, "/rejoin, resign"
+D2bnetHelp25a, strD2bnetHelp25a, "Powoduje ponowne wejœcie operatora na kana³, przez co pojawi siê on na koñcu / u do³u listy zamiast na pocz¹tku /u góry. Tê komendê mo¿e wpisaæ tylko operator kana³u."
+
+D2bnetHelp26, strD2bnetHelp26, "/whois <nazwakonta>, /where <nazwakonta>"
+D2bnetHelp26b, strD2bnetHelp26b, "/whereis <nazwakonta>"
+D2bnetHelp26a, strD2bnetHelp26a, "Wyszukiwanie innego gracza we wszystkich publicznych kana³ach battle.net i wszystkich rozgrywkach Blizzard. Otrzymasz nazwê u¿ywanego konta, jego numer i aktualn¹ lokalizacjê."
+
+D2bnetHelp27, strD2bnetHelp27, "/whoami"
+D2bnetHelp27a, strD2bnetHelp27a, "Dostarcza Ci informacji odnoœnie Twojego aktualnego numeru konta i lokalizacji w battle.net."
+
+D2bnetHelp28, strD2bnetHelp28, "/d2notify"
+D2bnetHelp28a, strD2bnetHelp28a, "Prze³¹cza wskaŸniki Do³¹cz/Opuœæ (Join/Leave) na kanale rozmów."
+
+//This command is English only
+D2bnetHelp29, strD2bnetHelp29, "/help, /?" 
+D2bnetHelp29a, strD2bnetHelp29a, "Powoduje wyœwietlenie tekstu pomocy ogólnej battle.net"
+
+D2bnetHelp30, strD2bnetHelp30, "/time"
+D2bnetHelp30a, strD2bnetHelp30a, "Dostarcza informacji na temat czasu obowi¹zuj¹cego w battle.net i Twojego czasu lokalnego.
+
+D2bnetHelp31, strD2bnetHelp31, "/users"
+D2bnetHelp31a, strD2bnetHelp31a, "Wyœwietla liczbê graczy, rozgrywek i kana³ów, które s¹ obecnie aktywne w ca³ym battle.net."
+
+D2bnetHelp32, strD2bnetHelp32, "/stats <nazwakonta> <programID>"
+D2bnetHelp32a, strD2bnetHelp32a,"Wyœwietla rankingi dla innych gier wykorzystuj¹cych battle.net. Identyfikatory programów (Program ID) dla ka¿dej z gier to: StarCraft < STAR>, Brood War <STARX>, and Warcraft II: battle.net Edition <W2BN>."
+
+D2bnetHelp33, strD2bnetHelp33, "P-klikniêcie na w³asnej postaci pozwala edytowaæ jej profil."
+
+D2bnetHelp34, strD2bnetHelp34, "Za pomoc¹ klawisza TAB mo¿na prze³¹czaæ pomiêdzy 10 poleceniami ostatnio wpisanymi w pokoju rozmów battle.net."
+
+D2bnetHelp35, strD2bnetHelp35, "Jeœli potrzebujesz dalszych informacji, proszê skorzystaæ z kana³u POMOCY TECHNCZNEJ (TECHNICAL SUPPORT) na battle.net, zajrzeæ do instrukcji gry Diablo II lub zajrzeæ na witrynê pomocy technicznej firmy Blizzard pod adresem: http://www.blizzard.com/support/."
+
+D2bnetHelp51, strD2bnetHelp51, "KOMENDY BATTLE.NET"
+D2bnetHelp52, strD2bnetHelp52, "/whisper"
+D2bnetHelp53, strD2bnetHelp53, "/me"
+D2bnetHelp54, strD2bnetHelp54, "/away"
+D2bnetHelp55, strD2bnetHelp55, "/squelch, /unsquelch"
+D2bnetHelp56, strD2bnetHelp56, "/ban, /unban, /kick"
+D2bnetHelp57, strD2bnetHelp57, "/channel"
+D2bnetHelp58, strD2bnetHelp58, "/whois, /where, /whoami"
+D2bnetHelp59, strD2bnetHelp59, "/d2notify"
+D2bnetHelp60, strD2bnetHelp60, "/designate, /rejoin"
+D2bnetHelp61, strD2bnetHelp61, "/time"
+D2bnetHelp62, strD2bnetHelp62, "/who, /users" 
+D2bnetHelp63, strD2bnetHelp63, "/stats"
